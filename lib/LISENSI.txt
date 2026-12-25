@@ -1,0 +1,4 @@
+jsPDF: MIT
+jsPDF-AutoTable: MIT
+SheetJS Community Edition: Apache-2.0
+Figtree: SIL Open Font License 1.1
